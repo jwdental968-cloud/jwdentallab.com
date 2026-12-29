@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product Examples | JW Dental Lab</title><link rel="stylesheet" href="styles.css?v=digital-feature"></head><body><div id="app"></div><script src="app.js?v=digital-video"></script><script>
+if(new URLSearchParams(location.search).get('type')==='digital'){
+ const hero=document.querySelector('main .pagehero');
+ const gallery=document.querySelector('main .case-gallery');
+ if(gallery) gallery.closest('section').remove();
+ if(hero){
+  const media=document.createElement('section');
+  media.className='digital-video-feature';
+  media.innerHTML='<video autoplay muted loop playsinline controls preload="auto" aria-label="Digital dental workflow video"><source src="assets/digital-solutions-video.mp4" type="video/mp4">Your browser does not support this video.</video>';
+  hero.after(media);
+ }
+}
+</script></body></html>
